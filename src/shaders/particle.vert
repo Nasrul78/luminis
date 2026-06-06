@@ -14,7 +14,6 @@
 //                v_color, v_alpha for fragment shader
 //
 // ─────────────────────────────────────────────
-#version 300 es
 precision highp float;
 
 // ─── Attributes ──────────────────────────────
@@ -117,8 +116,8 @@ vec2 gestureForce(
   vec4  spreadPalm,
   vec4  meta
 ) {
-  float active   = meta.y;
-  if (active < 0.5) return vec2(0.0);
+  float isActive = meta.y;
+  if (isActive < 0.5) return vec2(0.0);
 
   float strength = spreadPalm.w;
   vec2  palmPos  = spreadPalm.yz * u_resolution;

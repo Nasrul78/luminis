@@ -2,7 +2,7 @@
 //  LUMINIS — WebGL2 Utilities
 // ─────────────────────────────────────────────
 
-import type { GLContext, GLProgram, LuminisConfig } from "@/types";
+import type { GLContext, GLProgram, LuminisConfig } from "../types";
 
 // ─── Context ─────────────────────────────────
 
@@ -68,7 +68,10 @@ export function compileShader(
   const shader = gl.createShader(type);
   if (!shader) throw new Error("Failed to create shader object");
 
-  gl.shaderSource(shader, source);
+  // vite-plugin-glsl may inject a preamble before #version — strip and
+  // re-prepend it as the guaranteed first line to avoid compile errors.
+  const stripped = source.replace(/^\s*#version\s+[^\n]*\n?/, "");
+  gl.shaderSource(shader, "#version 300 es\n" + stripped);
   gl.compileShader(shader);
 
   if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {

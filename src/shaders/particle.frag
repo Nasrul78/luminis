@@ -10,7 +10,6 @@
 //  gl_PointCoord: (0,0) top-left → (1,1) bottom-right
 //                 center = (0.5, 0.5)
 // ─────────────────────────────────────────────
-#version 300 es
 precision mediump float;
 
 in  vec4  v_color;
