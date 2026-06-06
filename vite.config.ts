@@ -1,13 +1,20 @@
 import { defineConfig } from "vite";
 import glsl from "vite-plugin-glsl";
+import { resolve } from "path";
 
 export default defineConfig({
   plugins: [
     glsl({
       include: ["**/*.vert", "**/*.frag", "**/*.glsl"],
-      minify: false, // keep readable in dev
+      minify: false,
     }),
   ],
+
+  resolve: {
+    alias: {
+      "@": resolve(__dirname, "src"),
+    },
+  },
 
   worker: {
     format: "es", // ES module workers (Chrome 80+)
