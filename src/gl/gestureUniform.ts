@@ -32,7 +32,7 @@ import type {
   LandmarkIndex,
   LandmarkMap,
   Vec2,
-} from "../types";
+} from "@/types";
 
 // ─── Constants ───────────────────────────────
 

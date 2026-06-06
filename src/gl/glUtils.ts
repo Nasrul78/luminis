@@ -2,7 +2,7 @@
 //  LUMINIS — WebGL2 Utilities
 // ─────────────────────────────────────────────
 
-import type { GLContext, GLProgram, LuminisConfig } from "../types";
+import type { GLContext, GLProgram, LuminisConfig } from "@/types";
 
 // ─── Context ─────────────────────────────────
 

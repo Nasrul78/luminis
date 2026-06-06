@@ -15,8 +15,8 @@
 // ─────────────────────────────────────────────
 
 import { Hands, type Results } from "@mediapipe/hands";
-import type { WorkerInMessage, WorkerOutMessage, HandData } from "../types";
-import { GestureProcessor, landmarksToMap } from "../gl/gestureUniform";
+import type { WorkerInMessage, WorkerOutMessage, HandData } from "@/types";
+import { GestureProcessor, landmarksToMap } from "@/gl/gestureUniform";
 
 // ─── State ───────────────────────────────────
 

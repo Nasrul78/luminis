@@ -17,7 +17,7 @@ import type {
   ParticleSystem,
   GestureUniform,
   PingPongBuffer,
-} from "../types";
+} from "@/types";
 
 import {
   buildProgram,
@@ -30,8 +30,8 @@ import {
   initParticleData,
 } from "./glUtils";
 
-import vertSrc from "../shaders/particle.vert?raw";
-import fragSrc from "../shaders/particle.frag?raw";
+import vertSrc from "@/shaders/particle.vert?raw";
+import fragSrc from "@/shaders/particle.frag?raw";
 
 // ─── Transform Feedback varyings ─────────────
 // Must match the `out` variable names in particle.vert
