@@ -1,0 +1,54 @@
+/* ─────────────────────────────────────────────
+   LUMINIS — Global Styles
+   Minimal by design. The canvas is the UI.
+───────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+/* ── Canvas ──────────────────────────────── */
+
+#luminis-canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  /* Canvas pixel dimensions set by JS via devicePixelRatio */
+}
+
+/* ── Boot overlay ────────────────────────── */
+
+#luminis-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  z-index: 10;
+  transition: opacity 0.6s ease;
+}
+
+/* ── Status text ─────────────────────────── */
+
+#luminis-status {
+  font-family: ui-monospace, "Cascadia Code", "Fira Code", monospace;
+  font-size: clamp(13px, 1.5vw, 16px);
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 0 24px;
+  line-height: 1.6;
+}
