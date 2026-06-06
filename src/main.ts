@@ -16,7 +16,6 @@
 import type {
   AppState,
   AppStatus,
-  GestureUniform,
   LuminisConfig,
   WorkerInMessage,
   WorkerOutMessage,
@@ -156,7 +155,7 @@ function stopLoop(): void {
   }
 }
 
-function loop(now: DOMHighResTimeStamp): void {
+function loop(_now: DOMHighResTimeStamp): void {
   rafId = requestAnimationFrame(loop);
 
   const { gl, particles } = state;
@@ -200,7 +199,7 @@ resizeObserver.observe(canvas);
 
 // ─── Adaptive particle count ─────────────────
 
-function startAdaptTimer(config: LuminisConfig): void {
+function startAdaptTimer(_config: LuminisConfig): void {
   if (adaptTimer) clearInterval(adaptTimer);
 
   adaptTimer = setInterval(() => {
